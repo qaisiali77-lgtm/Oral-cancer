@@ -1,0 +1,632 @@
+import React, { useState } from 'react';
+import { AlertCircle, TrendingUp, TrendingDown, Shield, Info, Activity, Users, ChevronRight, Clock, Target } from 'lucide-react';
+
+export default function OralCancerScreening() {
+  const [activeSection, setActiveSection] = useState('definition');
+
+  const sections = {
+    definition: {
+      title: 'What is Oral Cancer Screening?',
+      icon: <Info className="w-6 h-6" />,
+      content: (
+        <div className="space-y-6">
+          <div className="relative h-64 bg-gradient-to-r from-blue-500 to-indigo-600 rounded-xl overflow-hidden mb-6">
+            <div className="absolute inset-0 flex items-center justify-center">
+              <div className="text-center text-white p-8">
+                <Activity className="w-16 h-16 mx-auto mb-4" />
+                <h3 className="text-2xl font-bold">Early Detection Saves Lives</h3>
+              </div>
+            </div>
+          </div>
+
+          <p className="text-lg leading-relaxed text-gray-700">
+            Oral cancer screening is a systematic examination performed by healthcare professionals to detect signs of cancer or precancerous conditions in the mouth, lips, tongue, gums, throat, and surrounding tissues at early stages when treatment is most effective.
+          </p>
+          
+          <div className="bg-gradient-to-r from-blue-50 to-indigo-50 p-6 rounded-xl border-l-4 border-blue-500">
+            <h3 className="font-semibold text-xl mb-3 text-blue-900 flex items-center gap-2">
+              <Target className="w-5 h-5" />
+              What Does Screening Involve?
+            </h3>
+            <div className="space-y-3 text-gray-700">
+              <div className="flex items-start gap-3">
+                <ChevronRight className="w-5 h-5 text-blue-600 mt-1 flex-shrink-0" />
+                <p><strong>Visual Examination:</strong> Dentist inspects all areas of the mouth, looking for abnormal tissue, white or red patches, lumps, or irregular surfaces</p>
+              </div>
+              <div className="flex items-start gap-3">
+                <ChevronRight className="w-5 h-5 text-blue-600 mt-1 flex-shrink-0" />
+                <p><strong>Physical Palpation:</strong> Feeling the tissues of the mouth, neck, and jaw to detect lumps or abnormalities not visible to the eye</p>
+              </div>
+              <div className="flex items-start gap-3">
+                <ChevronRight className="w-5 h-5 text-blue-600 mt-1 flex-shrink-0" />
+                <p><strong>Advanced Tools:</strong> Some dentists use special lights, dyes, or devices to identify suspicious tissues that may require biopsy</p>
+              </div>
+              <div className="flex items-start gap-3">
+                <ChevronRight className="w-5 h-5 text-blue-600 mt-1 flex-shrink-0" />
+                <p><strong>Medical History Review:</strong> Discussion of risk factors, symptoms, and lifestyle habits</p>
+              </div>
+            </div>
+          </div>
+
+          <div className="grid md:grid-cols-2 gap-6">
+            <div className="bg-green-50 p-6 rounded-xl border-l-4 border-green-500">
+              <h3 className="font-semibold text-xl mb-3 text-green-900">Early Detection Benefits</h3>
+              <ul className="space-y-2 text-gray-700">
+                <li>• 84% survival rate when caught early</li>
+                <li>• Less invasive treatment options</li>
+                <li>• Better quality of life outcomes</li>
+                <li>• Lower treatment costs</li>
+                <li>• Faster recovery times</li>
+              </ul>
+            </div>
+            <div className="bg-amber-50 p-6 rounded-xl border-l-4 border-amber-500">
+              <h3 className="font-semibold text-xl mb-3 text-amber-900">Warning Signs to Watch</h3>
+              <ul className="space-y-2 text-gray-700">
+                <li>• Sores that don't heal within 2 weeks</li>
+                <li>• White or red patches in mouth</li>
+                <li>• Persistent lumps or thickening</li>
+                <li>• Difficulty swallowing or chewing</li>
+                <li>• Unexplained bleeding or numbness</li>
+              </ul>
+            </div>
+          </div>
+
+          <div className="bg-indigo-50 p-6 rounded-xl">
+            <h3 className="font-semibold text-xl mb-3 text-indigo-900 flex items-center gap-2">
+              <Clock className="w-5 h-5" />
+              Screening Recommendations
+            </h3>
+            <p className="text-gray-700 leading-relaxed">
+              The American Dental Association recommends annual oral cancer screenings for all adults, especially those over 40 or with risk factors. High-risk individuals should consider screenings every 6 months. The screening is quick, painless, and typically takes only 3-5 minutes during a regular dental checkup.
+            </p>
+          </div>
+        </div>
+      )
+    },
+    statistics: {
+      title: 'Statistics & Prevalence',
+      icon: <AlertCircle className="w-6 h-6" />,
+      content: (
+        <div className="space-y-6">
+          <div className="relative h-64 bg-gradient-to-r from-red-500 to-pink-600 rounded-xl overflow-hidden mb-6">
+            <div className="absolute inset-0 flex items-center justify-center">
+              <div className="text-center text-white p-8">
+                <Users className="w-16 h-16 mx-auto mb-4" />
+                <h3 className="text-3xl font-bold mb-2">54,000+</h3>
+                <p className="text-xl">New Cases Annually in the US</p>
+              </div>
+            </div>
+          </div>
+
+          <div className="grid md:grid-cols-2 gap-6">
+            <div className="bg-red-50 p-6 rounded-xl border-l-4 border-red-500 hover:shadow-lg transition-shadow">
+              <h3 className="font-bold text-3xl mb-2 text-red-900">54,540</h3>
+              <p className="text-red-800 font-semibold mb-2">New oral cavity & pharynx cancer cases (US, annually)</p>
+              <p className="text-sm text-red-700">Includes cancers of the mouth, tongue, and throat</p>
+            </div>
+            <div className="bg-orange-50 p-6 rounded-xl border-l-4 border-orange-500 hover:shadow-lg transition-shadow">
+              <h3 className="font-bold text-3xl mb-2 text-orange-900">11,580</h3>
+              <p className="text-orange-800 font-semibold mb-2">Deaths per year in the US</p>
+              <p className="text-sm text-orange-700">One person dies from oral cancer every hour</p>
+            </div>
+            <div className="bg-purple-50 p-6 rounded-xl border-l-4 border-purple-500 hover:shadow-lg transition-shadow">
+              <h3 className="font-bold text-3xl mb-2 text-purple-900">66%</h3>
+              <p className="text-purple-800 font-semibold mb-2">Overall 5-year survival rate</p>
+              <p className="text-sm text-purple-700">Varies significantly based on stage at diagnosis</p>
+            </div>
+            <div className="bg-indigo-50 p-6 rounded-xl border-l-4 border-indigo-500 hover:shadow-lg transition-shadow">
+              <h3 className="font-bold text-3xl mb-2 text-indigo-900">2:1</h3>
+              <p className="text-indigo-800 font-semibold mb-2">Male to female ratio</p>
+              <p className="text-sm text-indigo-700">Men are twice as likely to develop oral cancer</p>
+            </div>
+            <div className="bg-pink-50 p-6 rounded-xl border-l-4 border-pink-500 hover:shadow-lg transition-shadow">
+              <h3 className="font-bold text-3xl mb-2 text-pink-900">84%</h3>
+              <p className="text-pink-800 font-semibold mb-2">Survival rate when detected early</p>
+              <p className="text-sm text-pink-700">Stage I & II cancers have excellent prognosis</p>
+            </div>
+            <div className="bg-rose-50 p-6 rounded-xl border-l-4 border-rose-500 hover:shadow-lg transition-shadow">
+              <h3 className="font-bold text-3xl mb-2 text-rose-900">38%</h3>
+              <p className="text-rose-800 font-semibold mb-2">Survival rate for late-stage detection</p>
+              <p className="text-sm text-rose-700">Emphasizes importance of early screening</p>
+            </div>
+          </div>
+
+          <div className="bg-gradient-to-r from-gray-50 to-slate-50 p-6 rounded-xl border border-gray-200">
+            <h3 className="font-semibold text-xl mb-4 text-gray-800">Age Distribution</h3>
+            <div className="space-y-3">
+              <div>
+                <div className="flex justify-between mb-1">
+                  <span className="text-gray-700 font-medium">Average age at diagnosis: 64 years</span>
+                  <span className="text-gray-600">Most common</span>
+                </div>
+                <div className="w-full bg-gray-200 rounded-full h-3">
+                  <div className="bg-indigo-600 h-3 rounded-full" style={{width: '75%'}}></div>
+                </div>
+              </div>
+              <div>
+                <div className="flex justify-between mb-1">
+                  <span className="text-gray-700">Under age 50: 20% of cases</span>
+                  <span className="text-gray-600">Increasing trend</span>
+                </div>
+                <div className="w-full bg-gray-200 rounded-full h-3">
+                  <div className="bg-blue-500 h-3 rounded-full" style={{width: '20%'}}></div>
+                </div>
+              </div>
+              <p className="text-sm text-gray-600 mt-3">
+                Note: HPV-related oral cancers are increasingly affecting younger adults (ages 40-55)
+              </p>
+            </div>
+          </div>
+
+          <div className="bg-gradient-to-br from-teal-50 to-cyan-50 p-6 rounded-xl border-l-4 border-teal-500">
+            <h3 className="font-semibold text-xl mb-3 text-teal-900">Global Impact</h3>
+            <div className="space-y-3 text-gray-700">
+              <p>• <strong>Worldwide:</strong> Oral cancer accounts for 2-3% of all cancers, with over 377,000 new cases annually</p>
+              <p>• <strong>Highest rates:</strong> South and Southeast Asia (India, Pakistan, Bangladesh) due to tobacco and betel quid use</p>
+              <p>• <strong>Europe:</strong> Hungary, France, and Slovakia have elevated rates linked to alcohol and tobacco</p>
+              <p>• <strong>Mortality:</strong> Approximately 177,000 deaths globally each year</p>
+              <p>• <strong>Rising trend:</strong> HPV-related oropharyngeal cancers increasing 3-5% annually in Western countries</p>
+            </div>
+          </div>
+
+          <div className="bg-yellow-50 p-6 rounded-xl border border-yellow-300">
+            <h3 className="font-semibold text-xl mb-3 text-yellow-900">⚠️ Late Diagnosis Problem</h3>
+            <p className="text-gray-700 mb-3">
+              Unfortunately, most oral cancers are discovered at advanced stages (III or IV) because early lesions are often painless and go unnoticed. This is why regular screening is crucial:
+            </p>
+            <ul className="space-y-2 text-gray-700">
+              <li>• Only 35% of cases are detected at localized stage</li>
+              <li>• 50% are diagnosed after spread to lymph nodes</li>
+              <li>• Late diagnosis is the main reason for lower survival rates</li>
+            </ul>
+          </div>
+        </div>
+      )
+    },
+    riskIncrease: {
+      title: 'What Increases Risk',
+      icon: <TrendingUp className="w-6 h-6" />,
+      content: (
+        <div className="space-y-4">
+          <div className="relative h-64 bg-gradient-to-r from-red-600 to-orange-600 rounded-xl overflow-hidden mb-6">
+            <div className="absolute inset-0 flex items-center justify-center">
+              <div className="text-center text-white p-8">
+                <TrendingUp className="w-16 h-16 mx-auto mb-4" />
+                <h3 className="text-2xl font-bold">Know Your Risk Factors</h3>
+                <p className="mt-2">Understanding risk helps with prevention</p>
+              </div>
+            </div>
+          </div>
+
+          <div className="bg-red-50 p-6 rounded-xl border-l-4 border-red-600 hover:shadow-lg transition-shadow">
+            <h4 className="font-semibold text-xl mb-3 text-red-900 flex items-center gap-2">
+              <span className="bg-red-600 text-white px-3 py-1 rounded-full text-sm">Highest Risk</span>
+              Tobacco Use
+            </h4>
+            <div className="space-y-3 text-gray-700">
+              <p><strong>Impact:</strong> Increases risk by 5-10 times compared to non-users</p>
+              <p><strong>Statistics:</strong> Responsible for 75% of all oral cancer cases</p>
+              <p><strong>Types:</strong></p>
+              <ul className="ml-6 space-y-2">
+                <li>• Cigarettes, cigars, pipes (smoke contains 70+ carcinogens)</li>
+                <li>• Smokeless tobacco (chewing tobacco, snuff) - 50x higher risk for gum/cheek cancer</li>
+                <li>• Bidis and kreteks (alternative tobacco products)</li>
+              </ul>
+              <div className="bg-white p-4 rounded-lg mt-3">
+                <p className="text-sm"><strong>Duration matters:</strong> Risk increases with years of use. Heavy smokers (2+ packs/day) have 20x higher risk.</p>
+              </div>
+            </div>
+          </div>
+
+          <div className="bg-orange-50 p-6 rounded-xl border-l-4 border-orange-600 hover:shadow-lg transition-shadow">
+            <h4 className="font-semibold text-xl mb-3 text-orange-900 flex items-center gap-2">
+              <span className="bg-orange-600 text-white px-3 py-1 rounded-full text-sm">Highest Risk</span>
+              Heavy Alcohol Consumption
+            </h4>
+            <div className="space-y-3 text-gray-700">
+              <p><strong>Impact:</strong> Increases risk by 6 times independently</p>
+              <p><strong>Synergistic effect:</strong> Combined with tobacco use, risk multiplies to 30-40 times higher</p>
+              <p><strong>Mechanism:</strong> Alcohol acts as a solvent, allowing carcinogens to penetrate oral tissues more easily. Also causes dehydration and tissue damage.</p>
+              <p><strong>Risk levels:</strong></p>
+              <ul className="ml-6 space-y-1">
+                <li>• Light drinking (1-2 drinks/day): 1.5x risk</li>
+                <li>• Moderate (3-4 drinks/day): 3x risk</li>
+                <li>• Heavy (5+ drinks/day): 6x risk</li>
+              </ul>
+            </div>
+          </div>
+
+          <div className="bg-yellow-50 p-6 rounded-xl border-l-4 border-yellow-600 hover:shadow-lg transition-shadow">
+            <h4 className="font-semibold text-xl mb-3 text-yellow-900 flex items-center gap-2">
+              <span className="bg-yellow-600 text-white px-3 py-1 rounded-full text-sm">High Risk</span>
+              HPV Infection (Human Papillomavirus)
+            </h4>
+            <div className="space-y-3 text-gray-700">
+              <p><strong>HPV-16 strain:</strong> Linked to 70% of oropharyngeal cancers (back of throat, base of tongue, tonsils)</p>
+              <p><strong>Rising trend:</strong> Now accounts for 70% of oropharyngeal cancers in the US, up from 20% in the 1980s</p>
+              <p><strong>Demographics:</strong> Affecting younger, non-smoking adults (ages 40-55), more common in men</p>
+              <p><strong>Good news:</strong> HPV-related cancers generally respond better to treatment than tobacco-related cancers</p>
+              <p><strong>Transmission:</strong> Primarily through oral sexual contact</p>
+              <p><strong>Prevention:</strong> HPV vaccination (Gardasil 9) can prevent infection when given before exposure</p>
+            </div>
+          </div>
+
+          <div className="bg-amber-50 p-6 rounded-xl border-l-4 border-amber-600 hover:shadow-lg transition-shadow">
+            <h4 className="font-semibold text-xl mb-3 text-amber-900 flex items-center gap-2">
+              <span className="bg-amber-600 text-white px-3 py-1 rounded-full text-sm">Moderate Risk</span>
+              Excessive Sun Exposure
+            </h4>
+            <div className="space-y-2 text-gray-700">
+              <p><strong>Affects:</strong> Primarily lip cancer (especially lower lip)</p>
+              <p><strong>At risk:</strong> Outdoor workers, athletes, people in sunny climates</p>
+              <p><strong>UV radiation:</strong> Damages DNA in lip tissue cells, leading to cancerous changes over time</p>
+            </div>
+          </div>
+
+          <div className="grid md:grid-cols-2 gap-4">
+            <div className="bg-gray-50 p-5 rounded-xl border border-gray-200">
+              <h5 className="font-semibold mb-3 text-gray-800 text-lg">Lifestyle Risk Factors:</h5>
+              <ul className="space-y-2 text-gray-700">
+                <li>• <strong>Poor oral hygiene:</strong> Chronic inflammation increases risk</li>
+                <li>• <strong>Poor nutrition:</strong> Low fruit/vegetable intake (lacking protective antioxidants)</li>
+                <li>• <strong>Betel quid chewing:</strong> Common in Asia, increases risk 5-7x</li>
+                <li>• <strong>Marijuana use:</strong> Contains carcinogens similar to tobacco</li>
+              </ul>
+            </div>
+            <div className="bg-gray-50 p-5 rounded-xl border border-gray-200">
+              <h5 className="font-semibold mb-3 text-gray-800 text-lg">Medical Risk Factors:</h5>
+              <ul className="space-y-2 text-gray-700">
+                <li>• <strong>Age over 40:</strong> Risk increases with age; most cases occur after 60</li>
+                <li>• <strong>Gender:</strong> Men 2x more likely (changing due to HPV)</li>
+                <li>• <strong>Previous oral cancer:</strong> 20% develop second cancer</li>
+                <li>• <strong>Weakened immune system:</strong> HIV/AIDS, organ transplant recipients</li>
+                <li>• <strong>Genetic syndromes:</strong> Fanconi anemia, dyskeratosis congenita</li>
+              </ul>
+            </div>
+            <div className="bg-gray-50 p-5 rounded-xl border border-gray-200">
+              <h5 className="font-semibold mb-3 text-gray-800 text-lg">Physical Factors:</h5>
+              <ul className="space-y-2 text-gray-700">
+                <li>• <strong>Chronic irritation:</strong> Poorly fitting dentures, jagged teeth</li>
+                <li>• <strong>Lichen planus:</strong> Chronic inflammatory condition</li>
+                <li>• <strong>Leukoplakia/erythroplakia:</strong> Precancerous white or red patches</li>
+              </ul>
+            </div>
+            <div className="bg-gray-50 p-5 rounded-xl border border-gray-200">
+              <h5 className="font-semibold mb-3 text-gray-800 text-lg">Other Considerations:</h5>
+              <ul className="space-y-2 text-gray-700">
+                <li>• <strong>Family history:</strong> Genetic predisposition in some families</li>
+                <li>• <strong>Occupational exposure:</strong> Asbestos, wood dust, paint fumes</li>
+                <li>• <strong>Graft-versus-host disease:</strong> After bone marrow transplant</li>
+              </ul>
+            </div>
+          </div>
+
+          <div className="bg-red-100 p-6 rounded-xl border-2 border-red-400">
+            <h4 className="font-bold text-xl mb-3 text-red-900">⚠️ Combined Risk Factors</h4>
+            <p className="text-gray-800 leading-relaxed">
+              The most dangerous scenario is combining multiple risk factors. For example, a person who smokes heavily, drinks alcohol regularly, and has poor oral hygiene can have a risk that's <strong>100+ times higher</strong> than someone with none of these factors. This multiplicative effect makes prevention efforts even more critical.
+            </p>
+          </div>
+        </div>
+      )
+    },
+    riskDecrease: {
+      title: 'What Reduces Risk',
+      icon: <TrendingDown className="w-6 h-6" />,
+      content: (
+        <div className="space-y-4">
+          <div className="relative h-64 bg-gradient-to-r from-green-500 to-emerald-600 rounded-xl overflow-hidden mb-6">
+            <div className="absolute inset-0 flex items-center justify-center">
+              <div className="text-center text-white p-8">
+                <Shield className="w-16 h-16 mx-auto mb-4" />
+                <h3 className="text-2xl font-bold">Prevention is Powerful</h3>
+                <p className="mt-2">Small changes can dramatically reduce your risk</p>
+              </div>
+            </div>
+          </div>
+
+          <div className="bg-green-50 p-6 rounded-xl border-l-4 border-green-600 hover:shadow-lg transition-shadow">
+            <h4 className="font-semibold text-xl mb-3 text-green-900 flex items-center gap-2">
+              <Shield className="w-6 h-6" />
+              Quit Tobacco - The Single Most Important Step
+            </h4>
+            <div className="space-y-3 text-gray-700">
+              <p><strong>Immediate benefits:</strong> Within days, cancer-causing chemicals begin leaving your body</p>
+              <p><strong>Timeline of risk reduction:</strong></p>
+              <ul className="ml-6 space-y-2">
+                <li>• <strong>After 1 year:</strong> Risk drops by 30-40%</li>
+                <li>• <strong>After 5 years:</strong> Risk reduced by 50%</li>
+                <li>• <strong>After 10 years:</strong> Risk reduced by 70%</li>
+                <li>• <strong>After 20 years:</strong> Risk approaches that of never-users</li>
+              </ul>
+              <div className="bg-white p-4 rounded-lg mt-3">
+                <p className="font-semibold mb-2">Resources for quitting:</p>
+                <ul className="space-y-1 text-sm">
+                  <li>• National quitlines: 1-800-QUIT-NOW</li>
+                  <li>• Nicotine replacement therapy (patches, gum, lozenges)</li>
+                  <li>• Prescription medications (varenicline, bupropion)</li>
+                  <li>• Behavioral counseling and support groups</li>
+                  <li>• Mobile apps and online programs</li>
+                </ul>
+              </div>
+            </div>
+          </div>
+
+          <div className="bg-teal-50 p-6 rounded-xl border-l-4 border-teal-600 hover:shadow-lg transition-shadow">
+            <h4 className="font-semibold text-xl mb-3 text-teal-900 flex items-center gap-2">
+              <Shield className="w-6 h-6" />
+              Limit or Eliminate Alcohol
+            </h4>
+            <div className="space-y-3 text-gray-700">
+              <p><strong>Recommended limits:</strong></p>
+              <ul className="ml-6 space-y-2">
+                <li>• <strong>Men:</strong> No more than 2 drinks per day</li>
+                <li>• <strong>Women:</strong> No more than 1 drink per day</li>
+                <li>• <strong>Best option:</strong> Complete abstinence for those at high risk</li>
+              </ul>
+              <p><strong>Risk reduction:</strong> Limiting alcohol to recommended levels can reduce oral cancer risk by 40-50%</p>
+              <p><strong>Combined benefit:</strong> Quitting both tobacco and alcohol reduces risk by up to 80%</p>
+            </div>
+          </div>
+
+          <div className="bg-emerald-50 p-6 rounded-xl border-l-4 border-emerald-600 hover:shadow-lg transition-shadow">
+            <h4 className="font-semibold text-xl mb-3 text-emerald-900 flex items-center gap-2">
+              <Shield className="w-6 h-6" />
+              HPV Vaccination
+            </h4>
+            <div className="space-y-3 text-gray-700">
+              <p><strong>Protection rate:</strong> Can prevent up to 90% of HPV-related cancers when given before exposure</p>
+              <p><strong>Recommended for:</strong></p>
+              <ul className="ml-6 space-y-2">
+                <li>• <strong>Routine:</strong> Ages 11-12 (can start at age 9)</li>
+                <li>• <strong>Catch-up:</strong> Ages 13-26 if not previously vaccinated</li>
+                <li>• <strong>Adults 27-45:</strong> Consult doctor about benefits</li>
+              </ul>
+              <p><strong>Gardasil 9 vaccine:</strong> Protects against HPV types 16 and 18 (cause 90% of HPV-related oral cancers) plus 7 other cancer-causing types</p>
+              <p><strong>Dosing:</strong> 2-3 doses over 6 months depending on age</p>
+              <p><strong>Effectiveness:</strong> Studies show 70% reduction in oropharyngeal cancer risk in vaccinated populations</p>
+            </div>
+          </div>
+
+          <div className="bg-lime-50 p-6 rounded-xl border-l-4 border-lime-600 hover:shadow-lg transition-shadow">
+            <h4 className="font-semibold text-xl mb-3 text-lime-900 flex items-center gap-2">
+              <Shield className="w-6 h-6" />
+              Eat a Healthy, Protective Diet
+            </h4>
+            <div className="space-y-3 text-gray-700">
+              <p><strong>Risk reduction:</strong> Diet rich in fruits and vegetables can reduce risk by 20-50%</p>
+              <p><strong>Protective foods:</strong></p>
+              <ul className="ml-6 space-y-2">
+                <li>• <strong>Cruciferous vegetables:</strong> Broccoli, cauliflower, kale (contain cancer-fighting compounds)</li>
+                <li>• <strong>Citrus fruits:</strong> Oranges, lemons, grapefruit (vitamin C and flavonoids)</li>
+                <li>• <strong>Tomatoes:</strong> Rich in lycopene (powerful antioxidant)</li>
+                <li>• <strong>Berries:</strong> Blueberries, strawberries (anthocyanins fight cell damage)</li>
+                <li>• <strong>Green tea:</strong> Contains catechins that inhibit cancer growth</li>
+                <li>• <strong>Garlic and onions:</strong> Sulfur compounds boost immune function</li>
+                <li>• <strong>Leafy greens:</strong> Spinach, Swiss chard (folate helps DNA repair)</li>
+              </ul>
+              <p><strong>Key nutrients:</strong></p>
+              <ul className="ml-6 space-y-1">
+                <li>• Vitamin C, E, A (antioxidants)</li>
+                <li>• Beta-carotene (in orange/yellow vegetables)</li>
+                <li>• Folate (B vitamin)</li>
+                <li>• Selenium (mineral in nuts, fish)</li>
+              </ul>
+              <p><strong>What to avoid:</strong> Processed meats, excessive red meat, sugary foods, highly processed foods</p>
+            </div>
+          </div>
+
+          <div className="bg-cyan-50 p-6 rounded-xl border-l-4 border-cyan-600 hover:shadow-lg transition-shadow">
+            <h4 className="font-semibold text-xl mb-3 text-cyan-900 flex items-center gap-2">
+              <Shield className="w-6 h-6" />
+              Regular Dental Checkups & Screenings
+            </h4>
+            <div className="space-y-3 text-gray-700">
+              <p><strong>Recommended frequency:</strong></p>
+              <ul className="ml-6 space-y-2">
+                <li>• <strong>General population:</strong> Annual oral cancer screening</li>
+                <li>• <strong>High-risk individuals:</strong> Every 6 months</li>
+                <li>• <strong>Previous cancer patients:</strong> Every 3-4 months for first 2 years</li>
+              </ul>
+              <p><strong>Early detection impact:</strong> Screening enables detection at Stage I when survival rate is 84% vs 38% at Stage IV</p>
+              <p><strong>What to expect:</strong> Quick, painless exam taking 3-5 minutes; dentist checks for abnormalities, lumps, or suspicious lesions</p>
+              <p><strong>Self-examinations:</strong> Monthly self-checks at home can help catch changes early</p>
+              <div className="bg-white p-4 rounded-lg mt-3">
+                <p className="font-semibold mb-2">How to do a self-exam:</p>
+                <ol className="space-y-1 text-sm list-decimal ml-6">
+                  <li>Look at lips and front of gums in a mirror</li>
+                  <li>Tilt head back, look at roof of mouth</li>
+                  <li>Pull cheeks out to see inside surfaces</li>
+                  <li>Pull out tongue, look at all surfaces</li>
+                  <li>Feel under jaw and sides of neck for lumps</li>
+                </ol>
+              </div>
+            </div>
+          </div>
+
+          <div className="bg-blue-50 p-6 rounded-xl border-l-4 border-blue-600 hover:shadow-lg transition-shadow">
+            <h4 className="font-semibold text-xl mb-3 text-blue-900 flex items-center gap-2">
+              <Shield className="w-6 h-6" />
+              Sun Protection for Your Lips
+            </h4>
+            <div className="space-y-3 text-gray-700">
+              <p><strong>Essential protection:</strong></p>
+              <ul className="ml-6 space-y-2">
+                <li>• <strong>Lip balm with SPF 30+:</strong> Apply every 2 hours when outdoors</li>
+                <li>• <strong>Wide-brimmed hats:</strong> Provide shade for face and lips</li>
+                <li>• <strong>Avoid peak sun hours:</strong> Stay in shade between 10am-4pm when UV is strongest</li>
+                <li>• <strong>Seek shade:</strong> Use umbrellas, trees, or covered areas</li>
+              </ul>
+              <p><strong>At-risk groups:</strong> Outdoor workers (construction, agriculture, lifeguards), athletes, fair-skinned individuals</p>
+              <p><strong>Risk reduction:</strong> Consistent sun protection can reduce lip cancer risk by 50-70%</p>
+            </div>
+          </div>
+
+          <div className="bg-indigo-50 p-6 rounded-xl border-l-4 border-indigo-600 hover:shadow-lg transition-shadow">
+            <h4 className="font-semibold text-xl mb-3 text-indigo-900 flex items-center gap-2">
+              <Shield className="w-6 h-6" />
+              Maintain Excellent Oral Hygiene
+            </h4>
+            <div className="space-y-3 text-gray-700">
+              <p><strong>Daily routine:</strong></p>
+              <ul className="ml-6 space-y-2">
+                <li>• <strong>Brush twice daily:</strong> Use fluoride toothpaste, soft-bristled brush, 2 minutes each time</li>
+                <li>• <strong>Floss daily:</strong> Removes plaque between teeth where cancers can develop</li>
+                <li>• <strong>Use antimicrobial mouthwash:</strong> Reduces bacteria and inflammation</li>
+                <li>• <strong>Clean tongue:</strong> Use tongue scraper or brush to remove bacteria</li>
+              </ul>
+              <p><strong>Professional care:</strong></p>
+              <ul className="ml-6 space-y-2">
+                <li>• Dental cleanings every 6 months</li>
+                <li>• Address dental problems promptly (cavities, gum disease)</li>
+                <li>• Ensure dentures fit properly to avoid chronic irritation</li>
+                <li>• Fix broken or jagged teeth that irritate tissues</li>
+              </ul>
+              <p><strong>Why it matters:</strong> Chronic inflammation from poor oral health creates environment where cancer can develop. Good hygiene reduces this risk by 30-40%</p>
+            </div>
+          </div>
+
+          <div className="bg-purple-50 p-6 rounded-xl border-l-4 border-purple-600 hover:shadow-lg transition-shadow">
+            <h4 className="font-semibold text-xl mb-3 text-purple-900 flex items-center gap-2">
+              <Shield className="w-6 h-6" />
+              Additional Preventive Measures
+            </h4>
+            <div className="space-y-3 text-gray-700">
+              <p><strong>Practice safe sex:</strong> Limit number of sexual partners, use barriers to reduce HPV transmission risk</p>
+              <p><strong>Avoid betel quid/paan:</strong> Popular in Asia but highly carcinogenic; increases risk 5-7 times</p>
+              <p><strong>Stay hydrated:</strong> Drink plenty of water; dry mouth increases cancer risk</p>
+              <p><strong>Manage stress:</strong> Chronic stress weakens immune system; practice relaxation techniques</p>
+              <p><strong>Exercise regularly:</strong> 150 minutes/week of moderate activity boosts immune function</p>
+              <p><strong>Maintain healthy weight:</strong> Obesity linked to increased cancer risk</p>
+              <p><strong>Avoid marijuana smoking:</strong> Contains carcinogens similar to tobacco</p>
+            </div>
+          </div>
+
+          <div className="grid md:grid-cols-2 gap-4">
+            <div className="bg-gradient-to-br from-green-50 to-emerald-50 p-6 rounded-xl border-2 border-green-300">
+              <h5 className="font-bold text-lg mb-3 text-green-900">✓ Quick Prevention Checklist</h5>
+              <ul className="space-y-2 text-gray-700">
+                <li>✓ Don't use any tobacco products</li>
+                <li>✓ Limit alcohol to 1-2 drinks/day or less</li>
+                <li>✓ Get HPV vaccine (if eligible)</li>
+                <li>✓ Eat 5+ servings fruits/vegetables daily</li>
+                <li>✓ Visit dentist twice yearly</li>
+                <li>✓ Use SPF 30+ lip balm daily</li>
+                <li>✓ Brush and floss every day</li>
+                <li>✓ Do monthly self-exams</li>
+              </ul>
+            </div>
+            <div className="bg-gradient-to-br from-blue-50 to-cyan-50 p-6 rounded-xl border-2 border-blue-300">
+              <h5 className="font-bold text-lg mb-3 text-blue-900">📊 Cumulative Risk Reduction</h5>
+              <div className="space-y-3 text-gray-700">
+                <p>Following multiple prevention strategies provides <strong>compound protection:</strong></p>
+                <ul className="space-y-2">
+                  <li>• Quit tobacco: <strong>-70%</strong></li>
+                  <li>• Limit alcohol: <strong>-40%</strong></li>
+                  <li>• Healthy diet: <strong>-35%</strong></li>
+                  <li>• Regular screening: <strong>Early detection</strong></li>
+                  <li>• Good oral care: <strong>-30%</strong></li>
+                </ul>
+                <p className="text-sm mt-3 font-semibold bg-white p-3 rounded">
+                  Combined effect: Up to 85-90% risk reduction compared to someone with multiple risk factors!
+                </p>
+              </div>
+            </div>
+          </div>
+
+          <div className="bg-gradient-to-r from-green-100 to-emerald-100 p-6 rounded-xl border-2 border-green-500">
+            <h4 className="font-bold text-xl mb-3 text-green-900 flex items-center gap-2">
+              <Shield className="w-7 h-7" />
+              The Bottom Line
+            </h4>
+            <p className="text-gray-800 leading-relaxed text-lg">
+              While you can't eliminate oral cancer risk entirely, adopting these preventive measures can reduce your risk by <strong>80-90%</strong>. The most impactful changes are quitting tobacco and limiting alcohol. Combined with regular dental screenings and a healthy lifestyle, you give yourself the best possible protection. Remember: it's never too late to start making positive changes!
+            </p>
+          </div>
+        </div>
+      )
+    }
+  };
+
+  return (
+    <div className="min-h-screen bg-gradient-to-br from-blue-50 via-indigo-50 to-purple-50 p-4 md:p-6">
+      <div className="max-w-6xl mx-auto">
+        {/* Header */}
+        <div className="bg-white rounded-2xl shadow-2xl p-6 md:p-10 mb-6 border-t-4 border-indigo-600">
+          <div className="flex items-center gap-4 mb-4">
+            <div className="bg-indigo-600 p-4 rounded-full">
+              <Activity className="w-8 h-8 text-white" />
+            </div>
+            <div>
+              <h1 className="text-3xl md:text-5xl font-bold text-gray-800">
+                Oral Cancer Screening
+              </h1>
+              <p className="text-gray-600 text-lg md:text-xl mt-2">
+                Comprehensive Guide to Detection, Prevention & Risk Factors
+              </p>
+            </div>
+          </div>
+          <div className="bg-indigo-50 p-4 rounded-lg mt-4 border-l-4 border-indigo-600">
+            <p className="text-gray-700">
+              <strong>Did you know?</strong> Early detection can increase survival rates from 38% to 84%. Regular screening saves lives.
+            </p>
+          </div>
+        </div>
+
+        {/* Navigation */}
+        <div className="grid grid-cols-2 md:grid-cols-4 gap-3 mb-6">
+          {Object.entries(sections).map(([key, section]) => (
+            <button
+              key={key}
+              onClick={() => setActiveSection(key)}
+              className={`p-4 md:p-5 rounded-xl font-semibold transition-all flex flex-col md:flex-row items-center justify-center gap-2 text-sm md:text-base ${
+                activeSection === key
+                  ? 'bg-gradient-to-r from-indigo-600 to-purple-600 text-white shadow-lg scale-105 transform'
+                  : 'bg-white text-gray-700 hover:bg-indigo-50 hover:shadow-md'
+              }`}
+            >
+              {section.icon}
+              <span className="text-center md:text-left">{section.title}</span>
+            </button>
+          ))}
+        </div>
+
+        {/* Content */}
+        <div className="bg-white rounded-2xl shadow-2xl p-6 md:p-10">
+          <h2 className="text-2xl md:text-4xl font-bold text-gray-800 mb-6 flex items-center gap-3 pb-4 border-b-2 border-gray-200">
+            {sections[activeSection].icon}
+            {sections[activeSection].title}
+          </h2>
+          {sections[activeSection].content}
+        </div>
+
+        {/* Footer */}
+        <div className="mt-6 bg-gradient-to-r from-amber-50 to-orange-50 rounded-xl p-6 shadow-lg border-l-4 border-amber-500">
+          <div className="flex items-start gap-3">
+            <AlertCircle className="w-6 h-6 text-amber-600 flex-shrink-0 mt-1" />
+            <div>
+              <h3 className="font-bold text-lg text-amber-900 mb-2">Important Disclaimer</h3>
+              <p className="text-gray-700">
+                This information is for educational purposes only and should not replace professional medical advice. 
+                Always consult with qualified healthcare providers for diagnosis, treatment, and medical guidance. 
+                If you notice any unusual changes in your mouth, see a dentist or doctor immediately.
+              </p>
+            </div>
+          </div>
+        </div>
+
+        {/* Emergency Info */}
+        <div className="mt-4 bg-red-50 rounded-xl p-5 shadow border-l-4 border-red-500">
+          <h3 className="font-bold text-red-900 mb-2">⚠️ Seek Immediate Medical Attention If You Have:</h3>
+          <ul className="text-gray-700 space-y-1 ml-5">
+            <li>• A sore in your mouth that doesn't heal within 2-3 weeks</li>
+            <li>• Persistent pain, numbness, or bleeding in the mouth</li>
+            <li>• A lump or thickening in the cheek, neck, or throat</li>
+            <li>• Difficulty chewing, swallowing, speaking, or moving the jaw</li>
+            <li>• White or red patches that don't go away</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  );
+}
